@@ -252,18 +252,18 @@ h2::after{content:"";display:block;width:56px;height:2px;background:var(--gold);
 .exp{background:var(--alt)}
 .job{border-top:1px solid var(--rule)}
 .job:last-of-type{border-bottom:1px solid var(--rule)}
-.job summary{list-style:none;display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr) 28px;gap:clamp(12px,3vw,40px);align-items:center;padding:20px 0;cursor:pointer}
+.job summary{list-style:none;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 28px;gap:clamp(10px,2vw,24px);align-items:center;padding:10px 0;cursor:pointer}
 .job summary::-webkit-details-marker{display:none}
 .when{font-size:14px;color:var(--goldt);font-weight:600}
-.job h3{margin:0;font:600 24px/1.15 "Cormorant Garamond",serif}
+.job h3{margin:0;font:600 21px/1.15 "Cormorant Garamond",serif}
 .co{display:block;margin-top:2px;font-weight:600;color:var(--mute);font-size:15px}
 .pm{width:28px;height:28px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;transition:transform .25s}
 .pm svg{width:14px;height:14px}
 .job[open] .pm{transform:rotate(45deg);border-color:var(--gold);color:var(--goldt)}
-.job ul{margin:0 0 22px;padding-inline-start:calc(min(210px,100%) + clamp(12px,3vw,40px) + 18px)}
-.job li{margin:6px 0;max-width:76ch}.job li::marker{color:var(--gold)}
+.job ul{margin:0 0 14px;padding-inline-start:calc(min(150px,100%) + clamp(10px,2vw,24px) + 18px)}
+.job li{margin:4px 0;max-width:76ch}.job li::marker{color:var(--gold)}
 .early{margin-top:22px;color:var(--mute)}
-@media(max-width:720px){.job summary{grid-template-columns:minmax(0,1fr) 28px}.job summary .when{grid-column:1/-1;margin-bottom:-12px}.job ul{padding-inline-start:18px}}
+@media(max-width:720px){.job summary{grid-template-columns:minmax(0,1fr) 28px}.job summary .when{grid-column:1/-1;margin-bottom:-8px}.job ul{padding-inline-start:18px}}
 </style>
 <section class="band exp" id="experience"><div class="wrap">
   <h2>Experience</h2>
