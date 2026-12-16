@@ -71,9 +71,9 @@ html[lang=ar] h1{font:700 32px/1.3 "Noto Naskh Arabic",serif}
   <section class="head">
     <div class="seal"><img src="monica-jhingon-avatar.jpg" alt="Portrait of Monica Jhingon" width="320" height="320"></div>
     <h1 data-en="Monica Jhingon" data-ar="مونيكا جينغون">Monica Jhingon</h1>
-    <p class="role" data-en="Capability Development Specialist" data-ar="أخصائية تطوير القدرات">Capability Development Specialist</p>
+    <p class="role" data-en="HR | Learning and Development Leader" data-ar="قائدة الموارد البشرية والتعلم والتطوير">HR | Learning and Development Leader</p>
     <p class="tags" data-en="Learning &amp; Development | Organisation Development | Talent Management | HR Capability" data-ar="التعلم والتطوير | التطوير المؤسسي | إدارة المواهب | تطوير قدرات الموارد البشرية">Learning &amp; Development | Organisation Development | Talent Management | HR Capability</p>
-    <div class="where"><span class="dot" aria-hidden="true"></span><span data-en="Dubai, UAE | Open to full-time roles" data-ar="دبي، الإمارات | متاحة للوظائف بدوام كامل">Dubai, UAE | Open to full-time roles</span></div>
+    <div class="where"><span class="dot" aria-hidden="true"></span><span data-en="Dubai, UAE | Available immediately | Open to relocation" data-ar="دبي، الإمارات | متاحة فورًا | منفتحة على الانتقال">Dubai, UAE | Available immediately | Open to relocation</span></div>
   </section>
 
 <style>
@@ -142,7 +142,7 @@ dialog button{min-height:44px;padding:0 22px;border-radius:999px;border:1px soli
 footer{max-width:448px;margin:0 auto;padding:22px 16px calc(34px + env(safe-area-inset-bottom));text-align:center;font-size:13px;color:light-dark(#5A6679,#8C98AA)}
 footer a{color:var(--gold);font-weight:600;text-decoration:none}
 </style>
-<footer><a href="index.html" data-en="View full profile" data-ar="عرض الملف المهني الكامل">View full profile</a><br>© <span id="yr">2026</span> Monica Jhingon</footer>
+<footer>© <span id="yr">2026</span> Monica Jhingon</footer>
 
 <dialog id="dlg"><div id="dq"></div><p id="dl"></p><button type="button" id="dc" data-en="Close" data-ar="إغلاق">Close</button></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -163,11 +163,8 @@ const L=[
  ['phone','Phone','الهاتف','+971 50 466 9319','tel:+971504669319'],
  ['wa','WhatsApp','واتساب','+971 52 290 3785','https://wa.me/971522903785'],
  ['mail','Email','البريد الإلكتروني','jhingonmonica@gmail.com','mailto:jhingonmonica@gmail.com'],
- ['user','Full profile','الملف المهني','jhingonmonica-creator.github.io','index.html'],
  ['time','Career timeline','المسار المهني','careertimelinemonica.netlify.app','https://careertimelinemonica.netlify.app'],
- ['brief','Portfolio','معرض الأعمال','monicajhingon.netlify.app','https://monicajhingon.netlify.app'],
- ['li','LinkedIn','لينكدإن','linkedin.com/in/monica-jhingon','https://www.linkedin.com/in/monica-jhingon'],
- ['gh','GitHub','غيت هب','github.com/jhingonmonica-creator','https://github.com/jhingonmonica-creator']
+
 ];
 const go='<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>';
 document.getElementById('links').innerHTML=L.map(([i,en,ar,v,h])=>`<li><a href="${h}"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[i]}</svg></span><span><span class="lb" data-en="${en}" data-ar="${ar}">${en}</span><br><span class="vl">${v}</span></span>${go}</a></li>`).join('');
